@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cybersecurity Awareness</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>🔐 Cybersecurity Awareness</h1>
+    <p>Learn how to stay safe online</p>
+</header>
+
+<nav>
+    <a href="#password">Password Safety</a>
+    <a href="#phishing">Phishing</a>
+    <a href="#browsing">Safe Browsing</a>
+    <a href="#quiz">Quiz</a>
+</nav>
+
+<main>
+
+<section id="password">
+    <h2>Password Safety</h2>
+
+    <p>
+        Use strong and unique passwords for your accounts.
+        Avoid using easily guessed information.
+    </p>
+
+    <ul>
+        <li>Use long passwords or passphrases.</li>
+        <li>Use different passwords for different accounts.</li>
+        <li>Enable multi-factor authentication when available.</li>
+        <li>Never share passwords with others.</li>
+    </ul>
+</section>
+
+<section id="phishing">
+    <h2>Phishing Awareness</h2>
+
+    <p>
+        Phishing messages try to trick people into revealing
+        sensitive information or clicking unsafe links.
+    </p>
+
+    <ul>
+        <li>Check the sender carefully.</li>
+        <li>Be cautious with unexpected links or attachments.</li>
+        <li>Do not share passwords or verification codes.</li>
+        <li>Verify unusual requests through a trusted channel.</li>
+    </ul>
+</section>
+
+<section id="browsing">
+    <h2>Safe Browsing</h2>
+
+    <p>
+        Follow safe browsing practices when using websites,
+        applications and public networks.
+    </p>
+
+    <ul>
+        <li>Keep your software updated.</li>
+        <li>Use trusted websites and applications.</li>
+        <li>Avoid entering sensitive information on suspicious sites.</li>
+        <li>Log out from shared devices.</li>
+    </ul>
+</section>
+
+<section id="quiz">
+
+    <h2>Cybersecurity Quiz</h2>
+
+    <div class="question">
+        <p>1. Which is safer?</p>
+
+        <button onclick="checkAnswer(1, 'a')">
+            A. A unique long password
+        </button>
+
+        <button onclick="checkAnswer(1, 'b')">
+            B. The same password everywhere
+        </button>
+    </div>
+
+    <div class="question">
+
+        <p>2. What should you do with a suspicious message?</p>
+
+        <button onclick="checkAnswer(2, 'a')">
+            A. Verify it before responding
+        </button>
+
+        <button onclick="checkAnswer(2, 'b')">
+            B. Immediately click the link
+        </button>
+
+    </div>
+
+    <div class="question">
+
+        <p>3. What helps protect online accounts?</p>
+
+        <button onclick="checkAnswer(3, 'a')">
+            A. Multi-factor authentication
+        </button>
+
+        <button onclick="checkAnswer(3, 'b')">
+            B. Sharing verification codes
+        </button>
+
+    </div>
+
+    <h3 id="score">Score: 0</h3>
+
+    <button onclick="resetQuiz()">
+        Reset Quiz
+    </button>
+
+</section>
+
+</main>
+
+<footer>
+    <p>Cybersecurity Awareness Project | Educational Purpose</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
